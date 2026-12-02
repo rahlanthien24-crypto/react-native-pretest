@@ -20,6 +20,8 @@ https://snack.expo.dev/@rahlanthien/ghinhonhanh
 
  4. Hình ảnh kiểm thử
 
-![KetQuaLuu](evidence/KetQua_Luu.png)
+<img width="342" height="597" alt="image" src="https://github.com/user-attachments/assets/8e66f9cc-0dc3-46a5-903e-22761189f72d" />
 
-![KetQuaXoa](evidence/KetQua_Xoa.png)# react-native-pretest
+
+<img width="343" height="556" alt="image" src="https://github.com/user-attachments/assets/378d8fda-b64d-4c37-87e7-820e1972ae4e" />
+
